@@ -1,0 +1,17 @@
+android-studio 2025.1.2.13-1
+bitwarden-bin 2025.8.2-1
+eclipse-java-bin 2:4.36-1
+google-chrome 139.0.7258.154-1
+lwjgl2 2.9.3-2
+mongodb-bin 8.0.13-1
+mongodb-compass-bin 1.46.8-1
+mongosh-bin 2.5.7-1
+notion-app-electron 4.17.0-1
+postman-bin 11.60.4-1
+spotify 1:1.2.63.394-1
+vesktop 1.5.8-3
+visual-studio-code-bin 1.103.2-1
+whatsapp-for-linux-git 1.7.0.r7.ga2d3732-1
+yay 12.5.0-1
+yay-debug 12.5.0-1
+zen-browser-bin 1.15.2b-1
